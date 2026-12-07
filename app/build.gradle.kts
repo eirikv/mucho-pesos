@@ -23,7 +23,11 @@ val googleWebClientId = localProperties
 
 android {
     namespace = "vige.land.muchopesos"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "vige.land.muchopesos"

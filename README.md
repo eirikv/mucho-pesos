@@ -37,9 +37,9 @@ The `Ledger` tab is strictly append-only (`A1:P`), with one row per event:
 
 ## Tech Stack
 
-- **Target**: Pixel 10 / Pixel 10 Pro (`minSdk = 36`, `compileSdk = 37`, `targetSdk = 37`)
-- **Toolchain**: Gradle `9.7.1`, Android Gradle Plugin `9.5.1` (built-in Kotlin), Kotlin `2.4.20`, JDK 21 (bytecode target JVM 17)
-- **UI**: Jetpack Compose BOM `2026.09.00`, Material 3, Navigation Compose, Lifecycle Compose
+- **Target**: Pixel 10 / Pixel 10 Pro (`minSdk = 36`, `compileSdk = 37.1`, `targetSdk = 37`)
+- **Toolchain**: Gradle `9.9.3`, Android Gradle Plugin `9.5.3` (built-in Kotlin), Kotlin `2.5.0`, JDK 21 (bytecode target JVM 17)
+- **UI**: Jetpack Compose BOM `2026.12.00`, Material 3, Navigation Compose, Lifecycle Compose
 - **Auth**: Android Credential Manager (`GetGoogleIdOption`) + Google Play Services `Identity.getAuthorizationClient`
 - **Data**: Retrofit 3, OkHttp 5, Kotlinx Serialization JSON, DataStore Preferences, Coroutines
 
